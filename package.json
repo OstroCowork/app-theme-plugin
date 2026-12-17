@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0",
+  "name": "app-theme-plugin",
+  "displayName": "App Themes & Appearance",
+  "description": "Plugin-owned theme engine for Ostro Cowork with built-in Dark, Midnight, Dracula, Nord, Forest, and Daylight themes, font scaling, live CSS variable injection, and extensibility for third-party theme packs.",
+  "version": "1.0.0",
+  "publisher": "ostrojs",
+  "type": "commonjs",
+  "extensionKind": "plugins",
+  "category": "appearance",
+  "main": "./extension.js",
+  "ui": "ui.js",
+  "migrations": "migrations/",
+  "os": [
+    "darwin",
+    "win32",
+    "linux"
+  ],
+  "engines": {
+    "ostroCowork": "^5.0.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "publisherTier": "official_default",
+  "removable": true,
+  "audience": "system_only",
+  "trustStatus": "verified_official",
+  "permissions": [
+    "db.plugin_table",
+    "ui.settings"
+  ],
+  "contributes": {
+    "tray": false,
+    "rightSection": false,
+    "settingsMenu": {
+      "enabled": true,
+      "optional": true,
+      "label": "Appearance & Themes",
+      "icon": "sparkles",
+      "order": 25
+    },
+    "views": [
+      {
+        "id": "app-theme-runtime",
+        "slot": "app.bootstrap",
+        "title": "App Theme Runtime"
+      },
+      {
+        "id": "app-theme-setup",
+        "slot": "setup.general",
+        "title": "Appearance & Theme"
+      },
+      {
+        "id": "app-theme-settings",
+        "slot": "settings.section",
+        "title": "Appearance & Themes"
+      }
+    ],
+    "commands": [
+      "app-theme.listThemes",
+      "app-theme.getActive",
+      "app-theme.setTheme",
+      "app-theme.registerTheme"
+    ]
+  },
+  "settingsSchema": {
+    "activeThemeId": {
+      "type": "string",
+      "label": "Active Theme",
+      "description": "Theme ID applied across Ostro Cowork.",
+      "default": "ostro-dark",
+      "scope": "global"
+    },
+    "fontScale": {
+      "type": "string",
+      "label": "Interface Font Scale",
+      "description": "compact, normal, or comfortable.",
+      "default": "normal",
+      "scope": "global"
+    }
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/app-theme-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/app-theme-plugin/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/app-theme-plugin.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/app-theme-plugin"
+  }
+}
