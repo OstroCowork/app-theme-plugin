@@ -57,12 +57,14 @@ function buildThemeCss(theme: ThemeDef, fontScale: string): string {
     html[data-ostro-theme="${theme.id}"] [class*="bg-[#1"],
     html[data-ostro-theme="${theme.id}"] [class*="bg-panel"],
     html[data-ostro-theme="${theme.id}"] [class*="bg-canvas"],
+    html[data-ostro-theme="${theme.id}"] [class*="bg-surface"],
     html[data-ostro-theme="${theme.id}"] [class*="bg-slate-9"] {
       background-color: var(--ostro-surface) !important;
       color: var(--ostro-text) !important;
     }
     html[data-ostro-theme="${theme.id}"] [class*="bg-[#2"],
     html[data-ostro-theme="${theme.id}"] [class*="bg-[#3"],
+    html[data-ostro-theme="${theme.id}"] [class*="bg-panelAlt"],
     html[data-ostro-theme="${theme.id}"] [class*="bg-slate-8"] {
       background-color: var(--ostro-elevated) !important;
       color: var(--ostro-text) !important;

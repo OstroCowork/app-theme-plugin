@@ -1,4 +1,3 @@
-"use strict";
 var __defProp = Object.defineProperty;
 var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
 var __getOwnPropNames = Object.getOwnPropertyNames;
@@ -17,7 +16,7 @@ var __copyProps = (to, from, except, desc) => {
 };
 var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
-// extensions/plugins/app-theme-plugin/ui.tsx
+// ../../Nodejs/OstroCoworkRegistries/plugins/app-theme-plugin/ui.tsx
 var ui_exports = {};
 __export(ui_exports, {
   default: () => ui_default,
@@ -54,12 +53,14 @@ function buildThemeCss(theme, fontScale) {
     html[data-ostro-theme="${theme.id}"] [class*="bg-[#1"],
     html[data-ostro-theme="${theme.id}"] [class*="bg-panel"],
     html[data-ostro-theme="${theme.id}"] [class*="bg-canvas"],
+    html[data-ostro-theme="${theme.id}"] [class*="bg-surface"],
     html[data-ostro-theme="${theme.id}"] [class*="bg-slate-9"] {
       background-color: var(--ostro-surface) !important;
       color: var(--ostro-text) !important;
     }
     html[data-ostro-theme="${theme.id}"] [class*="bg-[#2"],
     html[data-ostro-theme="${theme.id}"] [class*="bg-[#3"],
+    html[data-ostro-theme="${theme.id}"] [class*="bg-panelAlt"],
     html[data-ostro-theme="${theme.id}"] [class*="bg-slate-8"] {
       background-color: var(--ostro-elevated) !important;
       color: var(--ostro-text) !important;
